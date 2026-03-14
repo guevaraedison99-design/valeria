@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PARA LA MUJER MAS HERMOZA</title>
+
+<style>
+
+body{
+margin:0;
+background:#141414;
+font-family:Arial;
+display:flex;
+justify-content:center;
+}
+
+.phone{
+width:390px;
+background:#141414;
+color:white;
+min-height:100vh;
+overflow:hidden;
+}
+
+/* Header estilo Netflix */
+
+.header{
+padding:15px;
+font-size:22px;
+font-weight:bold;
+color:#e50914;
+display:flex;
+justify-content:space-between;
+}
+
+/* Hero */
+
+.hero{
+position:relative;
+height:280px;
+overflow:hidden;
+}
+
+.hero img{
+width:100%;
+height:100%;
+object-fit:cover;
+opacity:.8;
+}
+
+.overlay{
+position:absolute;
+bottom:20px;
+left:20px;
+right:20px;
+animation:fadeIn 2s;
+}
+
+.title{
+font-size:28px;
+font-weight:bold;
+}
+
+.buttons{
+margin-top:10px;
+display:flex;
+gap:10px;
+}
+
+.btn{
+flex:1;
+padding:10px;
+border-radius:5px;
+border:none;
+font-weight:bold;
+cursor:pointer;
+}
+
+.play{
+background:white;
+color:black;
+}
+
+.info{
+background:#333;
+color:white;
+}
+
+/* Carruseles */
+
+.section{
+padding:15px;
+}
+
+.section h2{
+font-size:16px;
+margin-bottom:10px;
+}
+
+.carousel{
+display:flex;
+gap:10px;
+overflow-x:auto;
+scroll-snap-type:x mandatory;
+}
+
+.card{
+min-width:120px;
+height:160px;
+background:#222;
+border-radius:8px;
+overflow:hidden;
+position:relative;
+scroll-snap-align:start;
+animation:float 6s infinite ease-in-out;
+}
+
+.card img{
+width:100%;
+height:100%;
+object-fit:cover;
+}
+
+.card span{
+position:absolute;
+bottom:5px;
+left:5px;
+background:rgba(0,0,0,.6);
+font-size:12px;
+padding:3px 6px;
+border-radius:4px;
+}
+
+/* Mensaje */
+
+.message{
+padding:20px;
+text-align:center;
+font-size:16px;
+line-height:1.6;
+display:none;
+animation:fadeIn 2s;
+}
+
+/* Confetti */
+
+.confetti{
+position:fixed;
+top:-10px;
+width:8px;
+height:8px;
+background:red;
+animation:fall 5s linear infinite;
+}
+
+@keyframes fall{
+to{
+transform:translateY(100vh);
+}
+}
+
+@keyframes fadeIn{
+from{opacity:0; transform:translateY(10px)}
+to{opacity:1; transform:translateY(0)}
+}
+
+@keyframes float{
+0%{transform:translateY(0)}
+50%{transform:translateY(-5px)}
+100%{transform:translateY(0)}
+}
+
+.footer{
+text-align:center;
+padding:20px;
+font-size:12px;
+color:#999;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="phone">
+
+<div class="header">
+Valeria ❤️ 🎂
+❤️
+</div>
+
+<div class="hero">
+
+<!-- CAMBIA ESTA IMAGEN -->
+<img src="F1.jpg">
+
+<div class="overlay">
+
+<div class="title">
+Hoy el mundo celebra a Valeria ❤️
+</div>
+
+<div class="buttons">
+
+<button class="btn play" onclick="playMusic()">
+▶ Reproducir
+</button>
+
+<button class="btn info" onclick="showMessage()">
+ℹ Mensaje
+</button>
+
+</div>
+</div>
+</div>
+
+<!-- MOMENTOS -->
+
+<div class="section">
+<h2>Momentos Especiales</h2>
+
+<div class="carousel">
+
+<div class="card">
+<img src="F2.jpg">
+<span>FAMILIA</span>
+</div>
+
+<div class="card">
+<img src="F3.jpg">
+<span>Recuerdo</span>
+</div>
+
+<div class="card">
+<img src="F4.jpg">
+<span>AMOR</span>
+</div>
+
+<div class="card">
+<img src="F5_.jpg">
+<span>ANHELO</span>
+</div>
+
+</div>
+</div>
+
+<!-- RECUERDOS -->
+
+<div class="section">
+<h2>Nuestra Historia</h2>
+
+<div class="carousel">
+
+<div class="card">
+<img src="N1.jpg">
+<span>Sonrisa</span>
+</div>
+
+<div class="card">
+<img src="N2.jpg">
+<span>Amor</span>
+</div>
+
+<div class="card">
+<img src="N3.jpg">
+<span>Juntos</span>
+</div>
+
+<div class="card">
+<img src="N4.jpg">
+<span>Siempre</span>
+</div>
+
+</div>
+</div>
+
+<!-- MENSAJE -->
+
+<div id="mensaje" class="message">
+
+💖 Hoy celebramos a la mujer más especial de mi vida.
+
+En este día tan importante quiero desearte un cumpleaños lleno de amor, alegría y momentos hermosos. 
+Espero que hoy puedas disfrutar cada instante rodeada de todas las personas que te quieren y de todos tus seres queridos.
+
+Gracias por cada sonrisa que me regalas, por cada momento que compartimos y por llenar mi vida de felicidad.
+
+Eres una persona increíble y me siento muy afortunado de tenerte en mi vida.
+
+🎂 Que este nuevo año esté lleno de sueños cumplidos, bendiciones y muchos momentos inolvidables.
+
+❤️ ¡Feliz cumpleaños, mi amor! 🎉
+
+</div>
+
+<div class="footer">
+Hecho con amor PARA: MI VALE ❤️
+</div>
+
+</div>
+
+<audio id="music">
+
+<source src="CUMPLE.mp3">
+
+</audio>
+
+<script>
+
+function playMusic(){
+
+document.getElementById("music").play();
+
+createConfetti();
+
+}
+
+function showMessage(){
+
+let m=document.getElementById("mensaje");
+m.style.display="block";
+m.scrollIntoView({behavior:"smooth"});
+
+}
+
+function createConfetti(){
+
+for(let i=0;i<40;i++){
+
+let c=document.createElement("div");
+c.className="confetti";
+
+c.style.left=Math.random()*100+"%";
+
+c.style.backgroundColor=
+"hsl("+Math.random()*360+",100%,50%)";
+
+c.style.animationDuration=
+(3+Math.random()*3)+"s";
+
+document.body.appendChild(c);
+
+}
+
+}
+
+</script>
+
+</body>
+</html>
